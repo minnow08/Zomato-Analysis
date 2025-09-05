@@ -1,0 +1,1 @@
+This project focuses on analyzing Zomato data using SQL, Excel, Power BI, and Tableau to derive meaningful business insights. The goal was to understand customer behavior, restaurant performance, and market trends by creating interactive dashboards and KPIs.
